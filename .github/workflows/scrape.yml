@@ -11,7 +11,8 @@ jobs:
         # uses: viperadnan-git/setup-warp@v1
       - name: run commands
         run: |
-          node ./m3u-checker.js test_input/ test_output/ --quiet
+          #node ./m3u-checker.js test_input/ test_output/ --quiet
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/junguler/m3u-radio-music-playlists.git /tmp/source && git -C /tmp/source sparse-checkout set "+merged+" && cp -r "/tmp/source/+merged+/." test_input/
       - name: git stuff
         run: |
           git config --local user.email "action[bot]@github.com"

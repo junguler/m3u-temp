@@ -1,6 +1,8 @@
 name: test
 on:
-  push: # workflow_dispatch:
+  # push: # workflow_dispatch:
+  schedule:
+    - cron: '30 5,11,17,23 * * *' # 03:00, 09:00, 15:00, 21:00 iran time (UTC+3:30)
 jobs:
   automated-scrape:
     runs-on: ubuntu-24.04 # ubuntu-latest

@@ -1,0 +1,39 @@
+#EXTM3U
+#EXTINF:-1,부산극동방송FM 93.3 (FEBC Busan HLQQ-FM)
+http://mlive2.febc.net:1935/live/bsfebc/playlist.m3u8
+#EXTINF:-1,AFN Daegu (Korea Only)
+https://14923.live.streamtheworld.com/AFNP_DGU_SC
+#EXTINF:-1,JIBS 제주국제자유도시방송
+http://123.140.197.22/stream/2/play.m3u8
+#EXTINF:-1,CJB 청주방송 Joy FM
+http://1.222.207.80:1935/live/cjbradio/playlist.m3u8
+#EXTINF:-1,TBN 광주교통방송
+http://radio2.tbn.or.kr:1935/gwangju/myStream/playlist.m3u8
+#EXTINF:-1,Una FM 마음챙김을 위한 힐링 라디오
+http://cdn.podbbang.com/data1/unamaster/6m080110m3.mp3
+#EXTINF:-1,AFN Kunsan (Korea Only)
+https://20103.live.streamtheworld.com/AFNP_KSN_SC
+#EXTINF:-1,TBN 대전교통방송
+http://radio2.tbn.or.kr:1935/daejeon/myStream/playlist.m3u8
+#EXTINF:-1,TBN 창원교통방송
+http://radio2.tbn.or.kr:1935/gyeongnam/myStream/playlist.m3u8
+#EXTINF:-1,TBN 강원교통방송
+http://radio2.tbn.or.kr:1935/gangwon/myStream/playlist.m3u8
+#EXTINF:-1,제주극동방송FM 104.7 (FEBC Jeju HLAZ)
+http://mlive2.febc.net:1935/live/jejufm/playlist.m3u8
+#EXTINF:-1,BTN라디오 울림 (울림채널)
+https://btn.nowcdn.co.kr/btn_ch4st/live.stream/playlist.m3u8
+#EXTINF:-1,TBN 울산교통방송
+http://radio2.tbn.or.kr:1935/ulsan/myStream/playlist.m3u8
+#EXTINF:-1,TBN 경북교통방송
+http://radio2.tbn.or.kr:1935/kyungbuk/myStream/playlist.m3u8
+#EXTINF:-1,BBN 성경방송네트워크
+http://www.bbnradio.org/WindowsMediaDotComASXLinks/wmkorean.asx
+#EXTINF:-1,광주CBS (CBS Gwangju)
+https://mytuner-radio.com/radio/country/south-korea-stations
+#EXTINF:-1,MBC충북 FM4U
+http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8?n=394a7d6a4e3c35429fb3
+#EXTINF:-1,MBC충북 표준FM
+http://211.33.246.4:32954/radio_stfm/myStream.sdp/chunklist_w392819215.m3u8?n=79f56bea19239cde12aa
+#EXTINF:-1,마포FM
+http://115.85.182.39/mapofm?type=.mp3?n=860cebea75d82329bf54

@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1,Radio Restauracion
+http://cdn-radio.elim.org.sv:8022/mp3_128
+#EXTINF:-1,Slobodný vysielač
+http://vysielanie.online/radio/8020/SV128.mp3?n=e1b709ecf11c96bcee11
+#EXTINF:-1,SRo2 Rádio Regina Stred
+http://icecast.stv.livebox.sk/regina-bb_128.mp3?n=b8d58676b005605e7568
+#EXTINF:-1,SRo2 Rádio Regina Východ
+http://icecast.stv.livebox.sk/regina-ke_128.mp3?n=861cf222a58fe5e83020
+#EXTINF:-1,SRo2 Rádio Regina Západ
+http://icecast.stv.livebox.sk/regina-ba_128.mp3?n=b266bae5ca4aef9cc5c9
+#EXTINF:-1,SRo3: Rádio Devín
+http://icecast.stv.livebox.sk/devin_128.mp3?n=a62cefa67fe7a420c1b9
+#EXTINF:-1,SRo6 Radio Slovakia International
+http://icecast.stv.livebox.sk/rsi_128.mp3?n=8a1acb962a739f5b490b
+#EXTINF:-1,SRo8 Rádio Litera
+http://icecast.stv.livebox.sk/litera_128.mp3?n=816cdb9925df25bc1780
+#EXTINF:-1,Záhorácke Rádio
+http://live.zahorackeradio.sk:8080/zr128.mp3?n=690622dc19a131d556ca
+#EXTINF:-1,TV Doktor
+https://live.tvdoktor.sk/high/index.m3u8?n=9d7bac6752e1c81657f6

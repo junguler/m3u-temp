@@ -70,13 +70,13 @@ function readIntegerEnv(name, fallback, minimum = 1) {
 }
 
 const concurrencyLimit = readIntegerEnv('CONCURRENCY', 50);
-const fileConcurrency = readIntegerEnv('FILE_CONCURRENCY', 5);
+const fileConcurrency = readIntegerEnv('FILE_CONCURRENCY', 1);
 const linkTimeout = readIntegerEnv('LINK_TIMEOUT', 8 * SECOND);
 const maxRedirects = readIntegerEnv('MAX_REDIRECTS', 3, 0);
 const progressInterval = readIntegerEnv('PROGRESS_INTERVAL', 1 * MINUTE);
 
 // Hard runtime limit for GitHub Actions (6h maximum). Stop 15 minutes early.
-const MAX_RUNTIME_MS = (5 * HOUR) + (45 * MINUTE);
+const MAX_RUNTIME_MS = (5 * HOUR) + (30 * MINUTE);
 // const MAX_RUNTIME_MS = (15 * MINUTE);
 
 const USER_AGENT = 'm3u-checker/1.0';

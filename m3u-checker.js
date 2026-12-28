@@ -70,7 +70,7 @@ function readIntegerEnv(name, fallback, minimum = 1) {
 }
 
 const concurrencyLimit = readIntegerEnv('CONCURRENCY', 50);
-const fileConcurrency = readIntegerEnv('FILE_CONCURRENCY', 1);
+const fileConcurrency = readIntegerEnv('FILE_CONCURRENCY', 5);
 const linkTimeout = readIntegerEnv('LINK_TIMEOUT', 8 * SECOND);
 const maxRedirects = readIntegerEnv('MAX_REDIRECTS', 3, 0);
 const progressInterval = readIntegerEnv('PROGRESS_INTERVAL', 1 * MINUTE);
